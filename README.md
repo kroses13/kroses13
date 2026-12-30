@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bridge.png">
-  <img alt="An empty bridge beneath a muted blue sky." src="./assets/bridge.png" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bridge.png">
+  <img alt="An empty bridge beneath a muted blue sky." src="./assets/bridge.webp" width="100%">
 </picture>
 
 # DARYL PONG
