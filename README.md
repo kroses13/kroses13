@@ -53,14 +53,14 @@ I design and build small, useful things where design, technology and everyday li
 
 ## Featured experiment
 
-<picture>
+<a href="https://uchiha-bay.vercel.app/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/modern-uchiha/static.webp">
   <img src="./assets/modern-uchiha/sequence.webp" width="100%" alt="Modern Uchiha — Fictional abilities. Everyday utilities. Sharingan for Kamui, Amaterasu, Tsukuyomi and Copy Technique activate in sequence.">
-</picture>
+</picture></a>
 
 An exploration of how the abilities of the Sharingan could be reimagined as everyday digital tools.
 
-<sub>Live project pending · <a href="./assets/modern-uchiha/ATTRIBUTION.md">Artwork credits</a></sub>
+<sub><a href="https://uchiha-bay.vercel.app/">Live project ↗</a> · <a href="./assets/modern-uchiha/ATTRIBUTION.md">Artwork credits</a></sub>
 
 <!--
 ## Dōjutsu
