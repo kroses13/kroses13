@@ -51,6 +51,14 @@ I design and build small, useful things where design, technology and everyday li
 
 ---
 
+## Featured experiment
+
+<a href="./assets/modern-uchiha/REVIEW.md"><img src="./assets/modern-uchiha/static.webp" width="100%" alt="Modern Uchiha — Fictional abilities. Everyday utilities. Sharingan for Kamui, Amaterasu, Tsukuyomi and Copy Technique. Explore the abilities."></a>
+
+An exploration of how the abilities of the Sharingan could be reimagined as everyday digital tools.
+
+<sub>Live project [PLACEHOLDER: production URL pending] · <a href="./assets/modern-uchiha/REVIEW.md">Compare banners ↗</a></sub>
+
 <!--
 ## Dōjutsu
 
